@@ -1,4 +1,4 @@
-# Folioblox Portfolio Siteee
+# Folioblox Portfolio Site
 
 Dokumentasi untuk menjalankan website portfolio secara lokal.
 
